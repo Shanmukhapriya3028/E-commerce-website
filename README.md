@@ -1,70 +1,200 @@
-# Getting Started with Create React App
+# 🛍️ Morrow Market – E-commerce Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Morrow Market** is a responsive e-commerce storefront application built using React. It provides a simple and user-friendly shopping experience where customers can explore everyday products, browse categories, search and sort products, view product details, and manage their shopping bag.
 
-## Available Scripts
+The application demonstrates essential e-commerce functionalities with a clean interface and responsive design.
 
-In the project directory, you can run:
+## ✨ Features
 
-### `npm start`
+### 🏠 Home Page
+- Responsive homepage with an attractive storefront layout.
+- Display of featured products.
+- Easy navigation to different sections of the website.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 🛒 Product Catalog
+- Browse a collection of everyday products.
+- View products with images, names, prices, and ratings.
+- Explore products by category.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 🔍 Search and Sorting
+- Search products by name.
+- Filter products based on categories.
+- Sort products by price.
 
-### `npm test`
+### 📦 Product Details
+- View detailed product information.
+- Display product descriptions and ratings.
+- Navigate between product listings and individual product pages.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### 🛍️ Shopping Bag
+- Add products to the shopping bag.
+- View selected products.
+- Increase or decrease product quantities.
+- Remove products from the shopping bag.
+- Display the total price.
+- Free-shipping progress indicator.
 
-### `npm run build`
+### 💳 Checkout
+- Demo checkout functionality.
+- Provides a basic checkout experience for demonstrating the shopping workflow.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 📱 Responsive Design
+- Mobile-friendly interface.
+- Responsive layouts for desktop, tablet, and mobile devices.
+- Consistent shopping experience across different screen sizes.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## 🛠️ Technologies Used
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend development |
+| JavaScript | Application logic and functionality |
+| React Router | Client-side navigation and routing |
+| HTML5 | Website structure |
+| CSS3 | Styling and responsive design |
+| npm | Package management |
 
-### `npm run eject`
+## 📂 Project Structure
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```text
+Ecommerce-main/
+│
+├── public/
+│   ├── favicon.ico
+│   ├── index.html
+│   ├── logo192.png
+│   ├── logo512.png
+│   ├── manifest.json
+│   └── robots.txt
+│
+├── src/
+│   ├── components/
+│   │   ├── Navbar.js
+│   │   ├── ProductCard.js
+│   │   └── cartComponent.js
+│   │
+│   ├── pages/
+│   │   ├── CartPage.js
+│   │   ├── CategoriesPage.js
+│   │   ├── Home.js
+│   │   ├── MultipleProductPage.js
+│   │   └── ProductSellingPage.js
+│   │
+│   ├── App.css
+│   ├── App.js
+│   ├── index.css
+│   ├── index.js
+│   ├── products.js
+│   ├── reportWebVitals.js
+│   └── setupTests.js
+│
+├── .gitignore
+├── package.json
+├── package-lock.json
+└── README.md
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## ⚙️ Installation and Setup
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Follow these steps to run the project locally.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### Prerequisites
 
-## Learn More
+Make sure you have installed:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- [Node.js](https://nodejs.org/)
+- npm (included with Node.js)
+- Git (optional, for cloning the repository)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 1. Clone the Repository
 
-### Code Splitting
+```bash
+git clone https://github.com/Shanmukhapriya3028/E-commerce-website.git
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### 2. Navigate to the Project Directory
 
-### Analyzing the Bundle Size
+```bash
+cd E-commerce-website
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+### 3. Install Dependencies
 
-### Making a Progressive Web App
+```bash
+npm install
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+### 4. Start the Development Server
 
-### Advanced Configuration
+```bash
+npm start
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+### 5. Open in Browser
 
-### Deployment
+Visit:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+```text
+http://localhost:3000
+```
 
-### `npm run build` fails to minify
+The application will run locally in your browser.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+## 🚀 Application Workflow
+
+1. Open the Morrow Market homepage.
+2. Browse the available products.
+3. Explore different product categories.
+4. Search for products or sort them by price.
+5. Select a product to view its details.
+6. Add products to the shopping bag.
+7. Manage product quantities and review the total.
+8. Proceed through the demo checkout flow.
+
+## 🎯 Project Objectives
+
+- Develop a responsive e-commerce storefront using React.
+- Understand component-based frontend development.
+- Implement navigation using React Router.
+- Build reusable product and shopping bag components.
+- Implement product search, category browsing, and sorting.
+- Understand shopping cart management and basic checkout workflows.
+- Improve practical frontend development skills.
+
+## 🔮 Future Enhancements
+
+The application can be extended with the following features:
+
+- User registration and login.
+- Backend integration using Node.js and Express.
+- Database integration for product and user management.
+- Persistent shopping cart functionality.
+- Payment gateway integration.
+- Order history and order tracking.
+- Admin dashboard for product management.
+- Wishlist functionality.
+- Product reviews and ratings.
+
+## 📌 Project Information
+
+| Detail | Description |
+|---|---|
+| Project Name | Morrow Market |
+| Project Type | E-commerce Web Application |
+| Frontend | React.js |
+| Routing | React Router |
+| Styling | CSS3 |
+| Build Tool | Create React App |
+| Status | Demo Application |
+
+## 👩‍💻 Author
+
+**Shanmukha Priya**
+
+GitHub: [Shanmukhapriya3028](https://github.com/Shanmukhapriya3028)
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star!
+
+**Morrow Market – Thoughtful Shopping, Made Simple.**
